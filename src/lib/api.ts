@@ -1,6 +1,6 @@
 import type { CampusEvent } from '../data/events';
 
-export const API_URL = 'https://aliya-nurlanovna.github.io/iwamad-w14-ci-test/api/events.json';
+export const API_URL = 'https://kydyralin.github.io/iwamad-w14-ci-test/api/events.json';
 
 export async function fetchEvents(): Promise<CampusEvent[]> {
   const response = await fetch(API_URL);
